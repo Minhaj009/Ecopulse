@@ -1,0 +1,9 @@
+iso_code,name,year,value
+WLD,World,1950,0
+WLD,World,1960,-50
+WLD,World,1970,-150
+WLD,World,1980,-300
+WLD,World,1990,-600
+WLD,World,2000,-1100
+WLD,World,2010,-1800
+WLD,World,2020,-2600

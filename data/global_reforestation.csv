@@ -1,0 +1,31 @@
+iso_code,name,year,value
+CHN,China,2021,2.0
+IND,India,2021,0.4
+RUS,Russia,2021,0.1
+USA,United States,2021,-0.2
+IDN,Indonesia,2021,-0.4
+BRA,Brazil,2021,-1.0
+CAN,Canada,2021,-0.1
+AUS,Australia,2021,-0.3
+ARG,Argentina,2021,-0.2
+ZAF,South Africa,2021,-0.1
+MEX,Mexico,2021,-0.1
+NGA,Nigeria,2021,0.0
+TUR,Turkey,2021,0.0
+PER,Peru,2021,-0.1
+COL,Colombia,2021,0.1
+VNM,Vietnam,2021,0.1
+THA,Thailand,2021,-0.1
+PHL,Philippines,2021,-0.1
+UKR,Ukraine,2021,0.0
+POL,Poland,2021,0.0
+FRA,France,2021,0.0
+ESP,Spain,2021,0.0
+DEU,Germany,2021,0.0
+ITA,Italy,2021,0.0
+KEN,Kenya,2021,-0.1
+ETH,Ethiopia,2021,0.0
+CHL,Chile,2021,-0.1
+NZL,New Zealand,2021,0.0
+SWE,Sweden,2021,0.0
+NOR,Norway,2021,0.0
